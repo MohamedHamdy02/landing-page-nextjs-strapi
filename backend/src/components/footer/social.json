@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_footer_socials",
+  "info": {
+    "displayName": "Social"
+  },
+  "options": {},
+  "attributes": {
+    "icon": {
+      "type": "enumeration",
+      "enum": [
+        "Twitter",
+        "Facebook",
+        "Plus"
+      ]
+    },
+    "url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_navbar_nav_links",
+  "info": {
+    "displayName": "NavLinks"
+  },
+  "options": {},
+  "attributes": {
+    "label": {
+      "type": "string"
+    },
+    "url": {
+      "type": "string"
+    },
+    "subLinks": {
+      "type": "component",
+      "component": "navbar.sub-links",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

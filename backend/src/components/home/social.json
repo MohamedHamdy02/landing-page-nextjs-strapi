@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_home_socials",
+  "info": {
+    "displayName": "Social"
+  },
+  "options": {},
+  "attributes": {
+    "social": {
+      "type": "enumeration",
+      "enum": [
+        "mail",
+        "phone",
+        "message-circle"
+      ]
+    },
+    "url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

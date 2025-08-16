@@ -1,0 +1,16 @@
+{
+  "navbar": {
+    "placeholder": "Search...",
+    "noResults": "No results found for"
+  },
+  "footer": {
+    "form": {
+      "validation": {
+        "email": "Invalid email address",
+        "required": "Email is required",
+        "alreadySubscribed": "Email already subscribed",
+        "success": "Email subscribed successfully"
+      }
+    }
+  }
+}

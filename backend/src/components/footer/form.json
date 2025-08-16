@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_footer_forms",
+  "info": {
+    "displayName": "Form"
+  },
+  "options": {},
+  "attributes": {
+    "placeholder": {
+      "type": "string"
+    },
+    "button": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

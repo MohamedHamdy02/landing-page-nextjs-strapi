@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "clients_sections",
+  "info": {
+    "singularName": "clients-section",
+    "pluralName": "clients-sections",
+    "displayName": "Clients Section"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "description": {
+      "type": "text",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    },
+    "client": {
+      "type": "component",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      },
+      "component": "home.client",
+      "repeatable": true
+    }
+  }
+}
